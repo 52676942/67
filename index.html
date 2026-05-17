@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Game Zone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== ГЛАВНЫЙ ЭКРАН ===== -->
+    <div id="menu-screen">
+        <header>
+            <h1>🎮 GAME ZONE</h1>
+            <p class="subtitle">Выбери картридж — начни игру</p>
+        </header>
+
+        <div class="cartridges">
+            <!-- Картридж 1 — Гонка -->
+            <div class="cartridge" onclick="selectGame('racing')">
+                <div class="cartridge-label">
+                    <div class="label-stripe"></div>
+                    <div class="label-content">
+                        <div class="cartridge-icon">🏎️</div>
+                        <h2>TURBO RACE</h2>
+                        <p>Гонка</p>
+                    </div>
+                    <div class="label-stripe"></div>
+                </div>
+                <div class="cartridge-body">
+                    <div class="cartridge-grooves">
+                        <div class="groove"></div><div class="groove"></div>
+                        <div class="groove"></div><div class="groove"></div>
+                        <div class="groove"></div>
+                    </div>
+                    <div class="cartridge-bottom"><span class="screws">⚫ ⚫</span></div>
+                </div>
+            </div>
+
+            <!-- Картридж 2 — Шутер -->
+            <div class="cartridge" onclick="selectGame('shooter')">
+                <div class="cartridge-label">
+                    <div class="label-stripe"></div>
+                    <div class="label-content">
+                        <div class="cartridge-icon">🔫</div>
+                        <h2>RED SHOOTER</h2>
+                        <p>Шутер</p>
+                    </div>
+                    <div class="label-stripe"></div>
+                </div>
+                <div class="cartridge-body">
+                    <div class="cartridge-grooves">
+                        <div class="groove"></div><div class="groove"></div>
+                        <div class="groove"></div><div class="groove"></div>
+                        <div class="groove"></div>
+                    </div>
+                    <div class="cartridge-bottom"><span class="screws">⚫ ⚫</span></div>
+                </div>
+            </div>
+        </div>
+
+        <footer><p>© 2026 Game Zone</p></footer>
+    </div>
+
+    <!-- ===== ЭКРАН ИГРЫ ===== -->
+    <div id="game-screen" class="hidden">
+        <div class="game-header">
+            <button class="back-btn" onclick="goBack()">← МЕНЮ</button>
+            <h2 id="game-title">GAME</h2>
+            <div class="score-display">Счёт: <span id="score">0</span></div>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        <div class="controls-info" id="controls-info"></div>
+
+        <!-- Модальное окно конца игры -->
+        <div id="game-over-modal" class="hidden">
+            <div class="modal-content">
+                <h2>GAME OVER</h2>
+                <div class="final-score-block">
+                    <p>Твой счёт: <span id="final-score" class="highlight">0</span></p>
+                    <p>Рекорд: <span id="best-score" class="highlight-gold">0</span></p>
+                </div>
+                <div class="modal-buttons">
+                    <button class="btn-retry" onclick="restartGame()">ЗАНОВО</button>
+                    <button class="btn-menu" onclick="goBack()">В МЕНЮ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

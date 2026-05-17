@@ -1,0 +1,261 @@
+/* ===== БАЗОВЫЕ НАСТРОЙКИ ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===== ГЛАВНОЕ МЕНЮ ===== */
+#menu-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #000;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #ff0000;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 1rem;
+}
+
+/* ===== КАРТРИДЖИ ===== */
+.cartridges {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.cartridge {
+    width: 200px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.cartridge:hover {
+    transform: translateY(-10px);
+}
+
+.cartridge-label {
+    background-color: #cc0000;
+    border-radius: 10px 10px 0 0;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #ff3333;
+    border-bottom: none;
+}
+
+.cartridge-icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.cartridge-label h2 {
+    font-size: 1rem;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.cartridge-label p {
+    font-size: 0.8rem;
+    color: #ffcccc;
+}
+
+.label-stripe {
+    height: 4px;
+    background-color: rgba(0,0,0,0.2);
+    margin: 5px 0;
+}
+
+.cartridge-body {
+    background-color: #1a1a1a;
+    border: 2px solid #333;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    padding: 15px;
+}
+
+.groove {
+    height: 6px;
+    background-color: #000;
+    margin-bottom: 4px;
+    border-radius: 2px;
+}
+
+.screws {
+    display: block;
+    text-align: center;
+    color: #444;
+    margin-top: 10px;
+    font-size: 0.8rem;
+    letter-spacing: 15px;
+}
+
+footer {
+    margin-top: 50px;
+    color: #444;
+    font-size: 0.8rem;
+}
+
+/* ===== ЭКРАН ИГРЫ ===== */
+#game-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #050505;
+    padding: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.game-header {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #111;
+    border: 1px solid #333;
+}
+
+.back-btn {
+    background-color: #990000;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background-color: #cc0000;
+}
+
+#game-title {
+    color: #ff4444;
+    font-size: 1.2rem;
+}
+
+.score-display {
+    color: #fff;
+    font-weight: bold;
+}
+
+#gameCanvas {
+    background-color: #000;
+    border: 2px solid #cc0000;
+    display: block;
+}
+
+.controls-info {
+    margin-top: 10px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* ===== МОДАЛЬНОЕ ОКНО ===== */
+#game-over-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.modal-content {
+    background-color: #111;
+    border: 2px solid #ff0000;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.modal-content h2 {
+    color: #ff0000;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.final-score-block {
+    margin-bottom: 20px;
+}
+
+.final-score-block p {
+    margin: 10px 0;
+    font-size: 1.2rem;
+}
+
+.highlight {
+    color: #fff;
+    font-weight: bold;
+}
+
+.highlight-gold {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-retry, .btn-menu {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+
+.btn-retry {
+    background-color: #cc0000;
+}
+
+.btn-retry:hover {
+    background-color: #ff0000;
+}
+
+.btn-menu {
+    background-color: #333;
+}
+
+.btn-menu:hover {
+    background-color: #555;
+}
